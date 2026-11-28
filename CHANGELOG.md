@@ -8,7 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## Unreleased
 
-The next version is 8.2.0-RC3.
+The next version is 8.2.0.
 
 ### Added
 
@@ -22,6 +22,11 @@ The next version is 8.2.0-RC3.
   database, and an API token for `example-client` with the scope `books:write`, printed alone on the last line;
   `--expires` sets its lifetime. The browser demo runs it on its embedded copy when it is built, so its page shows the
   example token and the API starts with books.
+
+### Changed
+
+- Symfony 8.2.0, its stable release, instead of its release candidate: the Symfony components required at `^8.2`, kept
+  on 8.2 by `extra.symfony.require`.
 
 ### Removed
 

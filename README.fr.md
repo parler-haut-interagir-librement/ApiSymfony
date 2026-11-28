@@ -108,7 +108,7 @@ SQLite, PostgreSQL et MySQL sans changement.
 ## Pile technologique 🔗
 
 * [PHP 8.5](https://www.php.net/releases/8.5/fr.php)
-* [Symfony 8.2](https://symfony.com/8), dès sa version candidate, avec [Symfony Security](https://symfony.com/doc/current/security.html)
+* [Symfony 8.2](https://symfony.com/8), avec [Symfony Security](https://symfony.com/doc/current/security.html)
 * [API Platform 5](https://api-platform.com), REST seulement
 * [Doctrine ORM 3 (DBAL 4)](https://www.doctrine-project.org) et ses migrations, sur SQLite, PostgreSQL ou MySQL
 * [`phil/api-keys-bundle`](https://packagist.org/packages/phil/api-keys-bundle) et
@@ -270,7 +270,7 @@ jours, l'OpenSSF Scorecard et zizmor, qui audite les *workflows*.
 | `symfony/form`, `symfony/security-csrf` | Aucun | Une API sans état n'a ni formulaire ni session à protéger. |
 | Aucun contrat d'API | Le document OpenAPI vérifié par `castor lint:openapi` et un test | L'API reste telle que son document la décrit. |
 
-Le reste demeure : Symfony 8.2 dès sa version candidate, PHP 8.5, Castor seulement, les portes de `phil/dev-tools`, les
+Le reste demeure : Symfony 8.2, PHP 8.5, Castor seulement, les portes de `phil/dev-tools`, les
 cinq suites de tests, la couverture du code à 100 %, FrankenPHP en mode *worker*, Sentry en production, les pages en
 anglais et en français, l'identité de PHIL et le crédit à Strangebuzz.
 
