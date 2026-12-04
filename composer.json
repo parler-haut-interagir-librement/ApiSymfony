@@ -81,7 +81,7 @@
         "symfony/web-link": "^8.2",
         "symfony/yaml": "^8.2",
         "twig/extra-bundle": "^3.31",
-        "twig/markdown-extra": "^3.31",
+        "twig/markdown-extra": "^3.31.1",
         "twig/twig": "^3.31"
     },
     "require-dev": {
