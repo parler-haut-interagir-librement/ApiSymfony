@@ -8,10 +8,27 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+The next release, 8.2.1.
+
+### Changed
+
+- The entities of `src/` are found by the container scan of Symfony 8.2: `auto_discover_entities: true` next to
+  `auto_mapping: true` in `config/packages/doctrine.yaml`, which no longer maps `App\Entity` by hand, and the bundles
+  keep mapping their own entities. An entity is mapped wherever it lives in `src/`. `src/Entity/` is no longer excluded
+  from the services in `config/services.yaml`, an exclusion that would hide the entities from the discovery; Symfony
+  leaves them out of the container by itself. The new `EntityDiscoveryTest` checks that no `App\` namespace is mapped
+  and that `Book` is.
+- `ContainerTest` leaves out the definitions tagged `container.excluded`, such as the entities the scan of `src/` now
+  finds: they are no services.
+
 ### Fixed
 
 - Rector: PHPStan is held at 2.3.x in `vendor-bin/rector`, because PHPStan 2.4.0 crashes Rector 2.9.2
   (`array_values(null)` in `PhpDocNodeResolver`, on type aliases).
+
+### Security
+
+- `twig/markdown-extra` is required at `^3.31.1`, the release that fixes GHSA-cxp7-29fv-2j25.
 
 ## [8.2.0] - 2026-11-29
 

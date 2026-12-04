@@ -121,7 +121,9 @@ SQLite, PostgreSQL and MySQL without a change.
 ### The resources
 
 API Platform turns each class marked `#[ApiResource]` into REST operations under `/api`. The example is
-[Book](src/Entity/Book.php), a Doctrine entity:
+[Book](src/Entity/Book.php), a Doctrine entity. An entity needs no mapping to write: `auto_discover_entities` in
+[config/packages/doctrine.yaml](config/packages/doctrine.yaml) finds the `#[Entity]` classes wherever they live in
+`src/`.
 
 | Operation | Who |
 |---|---|
