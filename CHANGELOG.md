@@ -29,6 +29,11 @@ The next release, 8.2.1.
 ### Security
 
 - `twig/markdown-extra` is required at `^3.31.1`, the release that fixes GHSA-cxp7-29fv-2j25.
+- The image of `docker/Dockerfile` is to be built again, with `docker compose build --pull`, so that its floating tag
+  `dunglas/frankenphp:1-php8.5` takes FrankenPHP 1.14.1, a security release that embeds the Mercure hub 1.1.7.
+  `FRANKENPHP_CONFIG` in `compose.yaml` declares the worker by its `file`, without a `match` rule, builds no `root` from
+  the request, and OPcache's JIT stays off: none of the three advisories of FrankenPHP (GHSA-2v8j-j26h-cpx5,
+  GHSA-h69m-723r-5w86, GHSA-hg2f-3j3f-v3r3) reaches the template as it is shipped.
 
 ## [8.2.0] - 2026-11-29
 
