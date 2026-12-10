@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=6817bda9c6806c5ca68a144dccb2ae6f8590b7b8867d245de955d0640e58e776 -->
+<!-- phil-dev source-sha256=390430bf69d86de5bea331c780f8e0ae734421f41d44e36aa9aed2a255fbe6f9 -->
 # ApiSymfony 🕸
 
 [![Latest Version](https://img.shields.io/packagist/v/phil/apisymfony.svg?style=flat-square)](https://packagist.org/packages/phil/apisymfony)
@@ -24,12 +24,13 @@ diffère, et pourquoi, est listé dans [Différences avec MicroSymfony](#différ
 
 ## Table des matières 📖
 
+* [Documentation](#documentation)
 * [Démo](#démo-)
 * [Démarrage rapide](#démarrage-rapide-)
   * [Avec le binaire Symfony](#avec-le-binaire-symfony-)
   * [Avec FrankenPHP et PostgreSQL](#avec-frankenphp-et-postgresql-)
   * [Avec MySQL](#avec-mysql-)
-* [Prérequis](#prérequis-)
+* [Prérequis](#prérequis)
 * [Pile technologique](#pile-technologique-)
 * [L'API](#lapi-)
 * [Tâches](#tâches-)
@@ -40,11 +41,19 @@ diffère, et pourquoi, est listé dans [Différences avec MicroSymfony](#différ
 * [Bundles PHIL](#bundles-phil-)
 * [Références](#références-)
 * [Autres gabarits « Parler Haut, Interagir Librement »](#autres-gabarits--parler-haut-interagir-librement--)
-* [Contribuer](#contribuer-)
+* [Contribuer](#contribuer)
 * [Sécurité](#sécurité-)
 * [Crédits](#crédits-)
-* [Licence](#licence-)
+* [Licence](#licence)
 * [Construit avec ApiSymfony](#construit-avec-apisymfony-)
+
+## Documentation
+
+| Document | Ce qu'il couvre |
+|---|---|
+| [Points d'extension](doc/fr/extension-points.md) | Ce qu'une application bâtie sur le gabarit change d'abord : les ressources et leurs droits, les données d'exemple, le contrat OpenAPI, les clients et leurs jetons, les requêtes d'autres origines, les tâches et les exceptions aux portes. |
+
+Les tâches et les portes de qualité sont décrites dans `vendor/phil/dev-tools/doc/`, une fois les dépendances installées.
 
 ## Démo 🌈
 
@@ -97,7 +106,7 @@ Avec le binaire Symfony, donnez la même variable dans `.env.local`, avec l'hôt
 ses tables par l'API de schéma de Doctrine DBAL et s'écrit dans le SQL de la base où elle tourne : elle tourne sur
 SQLite, PostgreSQL et MySQL sans changement.
 
-## Prérequis ⚙
+## Prérequis
 
 * [PHP 8.5](https://www.php.net/releases/8.5/fr.php) ou plus récent, avec les extensions de `composer.json`, et
   [Castor](https://castor.jolicode.com)
@@ -372,7 +381,7 @@ L'[organisation PHIL sur GitHub](https://github.com/parler-haut-interagir-librem
 * [WebSkeleton](https://github.com/parler-haut-interagir-librement/WebSkeleton) (`phil/webskeleton`) : WebSymfony et
   les outils de PHIL, organisé en DDD (Domain, Application, Infrastructure), en français et en anglais (`/fr`, `/en`).
 
-## Contribuer 🤝
+## Contribuer
 
 Voir [CONTRIBUTING](CONTRIBUTING.md) et le [Code de conduite](CODE_OF_CONDUCT.md).
 
@@ -387,9 +396,11 @@ Voir [SECURITY](SECURITY.md).
   et [ses contributeurs](https://github.com/strangebuzz/MicroSymfony/graphs/contributors)
 * [Tous les contributeurs d'ApiSymfony](https://github.com/parler-haut-interagir-librement/ApiSymfony/graphs/contributors)
 
-## Licence ⚖️
+## Licence
 
-The MIT License, avec l'attribution au dépôt d'origine qu'elle demande. Voir le [fichier de licence](LICENSE).
+La licence MIT, avec l'attribution au dépôt d'origine qu'elle demande : © Strangebuzz.com, et © Philippe Gamache,
+faisant affaire sous le nom Le Gnome Archiviste ; a Parler Haut Interagir Librement project. Voyez le
+[fichier de licence](LICENSE).
 
 ## Construit avec ApiSymfony 🛠️
 

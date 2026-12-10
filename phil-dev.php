@@ -7,6 +7,8 @@ declare(strict_types=1);
  * See vendor/phil/dev-tools/doc/configuration.md for every section.
  */
 return [
+    // Released on Packagist: its CHANGELOG has the usual sections.
+    'docs' => ['public' => true],
     'paths' => ['src', 'tests', 'migrations', 'bin', 'public', 'importmap.php'],
     // The API tests share one SQLite file: they run one after the other, with PHPUnit.
     'phpunit' => ['parallel' => false],

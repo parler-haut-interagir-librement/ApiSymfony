@@ -23,12 +23,13 @@ why, is listed in [Differences from MicroSymfony](#differences-from-microsymfony
 
 ## Table of Contents 📖
 
+* [Documentation](#documentation)
 * [Demo](#demo-)
 * [Quick-start](#quick-start-)
   * [With the Symfony binary](#with-the-symfony-binary-)
   * [With FrankenPHP and PostgreSQL](#with-frankenphp-and-postgresql-)
   * [With MySQL](#with-mysql-)
-* [Requirements](#requirements-)
+* [Requirements](#requirements)
 * [Stack](#stack-)
 * [The API](#the-api-)
 * [Tasks](#tasks-)
@@ -39,11 +40,19 @@ why, is listed in [Differences from MicroSymfony](#differences-from-microsymfony
 * [PHIL bundles](#phil-bundles-)
 * [References](#references-)
 * [Others “Proclaim Honestly, Interact Liberally” Skeletons](#others-proclaim-honestly-interact-liberally-skeletons-)
-* [Contributing](#contributing-)
+* [Contributing](#contributing)
 * [Security](#security-)
 * [Credits](#credits-)
-* [License](#license-)
+* [License](#license)
 * [Built with ApiSymfony](#built-with-apisymfony-)
+
+## Documentation
+
+| Document | What it covers |
+|---|---|
+| [Extension points](doc/extension-points.md) | What an application built from the template changes first: the resources and their rights, the example data, the OpenAPI contract, the clients and their tokens, the cross-origin requests, the tasks and the exceptions to the gates. |
+
+The tasks and the quality gates are described in `vendor/phil/dev-tools/doc/`, once the dependencies are installed.
 
 ## Demo 🌈
 
@@ -95,7 +104,7 @@ With the Symfony binary, set the same variable in `.env.local`, with the host of
 its tables through the schema API of Doctrine DBAL and is written in the SQL of the database it runs on: it runs on
 SQLite, PostgreSQL and MySQL without a change.
 
-## Requirements ⚙
+## Requirements
 
 * [PHP 8.5](https://www.php.net/releases/8.5/en.php) or later, with the extensions of `composer.json`, and
   [Castor](https://castor.jolicode.com)
@@ -361,7 +370,7 @@ The [PHIL organization on GitHub](https://github.com/parler-haut-interagir-libre
 * [WebSkeleton](https://github.com/parler-haut-interagir-librement/WebSkeleton) (`phil/webskeleton`): WebSymfony and the
   PHIL tools, organised in DDD (Domain, Application, Infrastructure), in French and in English (`/fr`, `/en`).
 
-## Contributing 🤝
+## Contributing
 
 See [CONTRIBUTING](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
 
@@ -376,9 +385,11 @@ See [SECURITY](SECURITY.md).
   and [its contributors](https://github.com/strangebuzz/MicroSymfony/graphs/contributors)
 * [All the contributors of ApiSymfony](https://github.com/parler-haut-interagir-librement/ApiSymfony/graphs/contributors)
 
-## License ⚖️
+## License
 
-The MIT License, with the attribution to the original repository it asks for. See the [license file](LICENSE).
+The MIT License, with the attribution to the original repository it asks for: © Strangebuzz.com, and © Philippe
+Gamache, doing business as Le Gnome Archiviste; a Parler Haut Interagir Librement project. See the
+[license file](LICENSE).
 
 ## Built with ApiSymfony 🛠️
 
