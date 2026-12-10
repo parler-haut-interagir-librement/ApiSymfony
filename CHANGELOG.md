@@ -8,7 +8,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
-The next release, 8.2.1.
+The next version is 8.2.1.
+
+### Added
+
+- `doc/extension-points.md` and its French mirror: what an application built from the template changes first, where
+  it lives, and what the rest of the template expects of it. The README gains a "Documentation" section that lists it,
+  its "Requirements", "Contributing" and "License" headings lose their emoji so that `phil-dev check-docs` finds them,
+  and its licence section names the holder, a Parler Haut Interagir Librement project.
 
 ### Changed
 
