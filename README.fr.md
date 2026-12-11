@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=390430bf69d86de5bea331c780f8e0ae734421f41d44e36aa9aed2a255fbe6f9 -->
+<!-- phil-dev source-sha256=4323fb357bfc43e84572932e69f3b7cc3347b2b0b886dafb033511ff7e66eb27 -->
 # ApiSymfony 🕸
 
 [![Latest Version](https://img.shields.io/packagist/v/phil/apisymfony.svg?style=flat-square)](https://packagist.org/packages/phil/apisymfony)
@@ -52,6 +52,7 @@ diffère, et pourquoi, est listé dans [Différences avec MicroSymfony](#différ
 | Document | Ce qu'il couvre |
 |---|---|
 | [Points d'extension](doc/fr/extension-points.md) | Ce qu'une application bâtie sur le gabarit change d'abord : les ressources et leurs droits, les données d'exemple, le contrat OpenAPI, les clients et leurs jetons, les requêtes d'autres origines, les tâches et les exceptions aux portes. |
+| [Assets précompressés](doc/fr/precompressed-assets.md) | Les copies Brotli, Zstandard et gzip des assets compilés : le build, le Caddyfile, `castor assets:precompressed`, une vérification par `curl`, et les mandataires de confiance. |
 
 Les tâches et les portes de qualité sont décrites dans `vendor/phil/dev-tools/doc/`, une fois les dépendances installées.
 
@@ -238,6 +239,7 @@ couverture, et les contrôles de cette application que `lint` et `ci` appellent 
 | `castor fix` | Rector, PHP-CS-Fixer, Twig-CS-Fixer, Biome et composer-normalize. |
 | `castor ci` | L'intégration continue, en local : la couverture, toutes les vérifications, puis `test:schema`. |
 | `castor hooks` | Les crochets git : les vérifications rapides des fichiers indexés avant chaque commit. |
+| `castor assets:precompressed` | Les assets compilés pour la prod, chaque fichier `.js` et `.css` vérifié pour ses copies `.br`, `.zst` et `.gz`. |
 
 ## Portes de qualité 🚦
 

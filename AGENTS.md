@@ -31,6 +31,7 @@ castor lint                      # every lint, the OpenAPI contract and the stat
 castor stan                      # PHPStan only
 castor fix                       # every fixer
 castor ci                        # coverage, then every lint
+castor assets:precompressed      # the prod assets and their .br, .zst and .gz copies
 ```
 
 ## Code style

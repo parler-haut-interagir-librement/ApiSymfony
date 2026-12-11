@@ -65,6 +65,7 @@
         "symfony/http-kernel": "^8.2",
         "symfony/intl": "^8.2",
         "symfony/monolog-bundle": "^4.1",
+        "symfony/process": "^8.2",
         "symfony/property-access": "^8.2",
         "symfony/property-info": "^8.2",
         "symfony/routing": "^8.2",

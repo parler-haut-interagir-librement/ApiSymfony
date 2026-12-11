@@ -8,8 +8,12 @@ declare(strict_types=1);
  */
 return [
     // Released on Packagist: its CHANGELOG has the usual sections.
-    'docs' => ['public' => true],
+    // cspell knows neither the Zstandard format nor nginx, nor the French « précompressés ».
+    'docs' => ['public' => true, 'words' => ['Zstandard', 'nginx', 'précompressés']],
     'paths' => ['src', 'tests', 'migrations', 'bin', 'public', 'importmap.php'],
+    // castor.php runs inside the Castor PHAR, whose functions PHPStan cannot see; the pre-commit hook hands it every
+    // staged PHP file, this one included.
+    'phpstan' => ['excludePaths' => ['castor.php']],
     // The API tests share one SQLite file: they run one after the other, with PHPUnit.
     'phpunit' => ['parallel' => false],
     // Besides the Symfony components, the classes of src/ may use these libraries and bundles, and no other: a new one
@@ -36,5 +40,7 @@ return [
         'symfony/stimulus-bundle', 'symfony/translation',
         'symfony/twig-bundle', 'symfony/ux-turbo', 'symfony/web-link', 'twig/extra-bundle',
         'twig/markdown-extra',
+        // The brotli and zstd commands AssetMapper compresses the assets with, in prod.
+        'symfony/process',
     ]],
 ];
