@@ -6,9 +6,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 [MicroSymfony](https://github.com/parler-haut-interagir-librement/MicroSymfony), the PHIL version of
 [strangebuzz/MicroSymfony](https://github.com/strangebuzz/MicroSymfony); its own changes are listed here.
 
-## [Unreleased]
-
-The next version is 8.2.1.
+## [8.2.1] - 2026-12-11
 
 ### Added
 
