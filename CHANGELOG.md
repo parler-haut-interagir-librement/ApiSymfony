@@ -19,6 +19,9 @@ The next version is 8.2.1.
 
 ### Changed
 
+- Symfony 8.2.1 in the lock, its first maintenance release, the requirements kept at `^8.2`: among its fixes, a `$`
+  in the path of an `access_control` entry or a firewall no longer matches before a trailing newline, and the
+  comparison constraints of the Validator refuse a value they cannot compare instead of letting it pass.
 - The entities of `src/` are found by the container scan of Symfony 8.2: `auto_discover_entities: true` next to
   `auto_mapping: true` in `config/packages/doctrine.yaml`, which no longer maps `App\Entity` by hand, and the bundles
   keep mapping their own entities. An entity is mapped wherever it lives in `src/`. `src/Entity/` is no longer excluded
