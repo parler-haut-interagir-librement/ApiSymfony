@@ -51,6 +51,7 @@ why, is listed in [Differences from MicroSymfony](#differences-from-microsymfony
 | Document | What it covers |
 |---|---|
 | [Extension points](doc/extension-points.md) | What an application built from the template changes first: the resources and their rights, the example data, the OpenAPI contract, the clients and their tokens, the cross-origin requests, the tasks and the exceptions to the gates. |
+| [Precompressed assets](doc/precompressed-assets.md) | The Brotli, Zstandard and gzip copies of the compiled assets: the build, the Caddyfile, `castor assets:precompressed`, a check with `curl`, and the proxies to trust. |
 
 The tasks and the quality gates are described in `vendor/phil/dev-tools/doc/`, once the dependencies are installed.
 
@@ -231,6 +232,7 @@ coverage threshold, and the checks of this application that `lint` and `ci` call
 | `castor fix` | Rector, PHP-CS-Fixer, Twig-CS-Fixer, Biome and composer-normalize. |
 | `castor ci` | The continuous integration, locally: coverage, every lint, then `test:schema`. |
 | `castor hooks` | The git hooks: the fast checks on the staged files before each commit. |
+| `castor assets:precompressed` | The assets compiled for prod, each `.js` and `.css` file checked for its `.br`, `.zst` and `.gz` copies. |
 
 ## Quality gates 🚦
 

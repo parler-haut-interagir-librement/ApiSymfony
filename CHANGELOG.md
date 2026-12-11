@@ -12,6 +12,16 @@ The next version is 8.2.1.
 
 ### Added
 
+- Precompressed assets: in prod, `asset-map:compile` writes the Brotli, Zstandard and gzip copies of each compiled
+  file at the strongest level, `config/packages/asset_mapper.yaml` listing the three formats so that a missing
+  `brotli` or `zstd` command stops the build instead of leaving a warning. `symfony/process`, which runs the two
+  commands, moves from `require-dev` to `require`. `docker/Dockerfile` installs both commands, and `docker/Caddyfile`,
+  copied over the Caddyfile of the FrankenPHP image, serves the copies of a compiled file with
+  `file_server { precompressed br zstd gzip }`, the rest going to `php_server` as before. `castor assets:precompressed`
+  compiles the assets for prod and fails when a `.js` or `.css` file lacks one of its three copies; the new `assets`
+  job of the continuous integration runs it. `doc/precompressed-assets.md` and its French mirror, listed in the README,
+  describe the build, the web server, a check with `curl` by `Accept-Encoding`, and the proxies to trust
+  (`SYMFONY_TRUSTED_PROXIES`, unset: none).
 - `doc/extension-points.md` and its French mirror: what an application built from the template changes first, where
   it lives, and what the rest of the template expects of it. The README gains a "Documentation" section that lists it,
   its "Requirements", "Contributing" and "License" headings lose their emoji so that `phil-dev check-docs` finds them,
@@ -19,6 +29,9 @@ The next version is 8.2.1.
 
 ### Changed
 
+- `PDO::ATTR_EMULATE_PREPARES` is off in `config/packages/doctrine.yaml`: under MySQL, `pdo_mysql` no longer emulates
+  the prepared statements, the server prepares them and returns typed values. PostgreSQL already prepared them on the
+  server and SQLite ignores the option. The test suites pass on MySQL 8.4.
 - Symfony 8.2.1 in the lock, its first maintenance release, the requirements kept at `^8.2`: among its fixes, a `$`
   in the path of an `access_control` entry or a firewall no longer matches before a trailing newline, and the
   comparison constraints of the Validator refuse a value they cannot compare instead of letting it pass.
@@ -38,6 +51,9 @@ The next version is 8.2.1.
 
 ### Security
 
+- API Platform 5.0.14 in the lock, the requirements kept at `^5.0`: from 5.0.11, the serializer no longer follows the
+  dotted keys of an input DTO as property paths, which went past `#[Ignore]` and wrote to related entities
+  (GHSA-74mw-9v8j-74g2).
 - `twig/markdown-extra` is required at `^3.31.1`, the release that fixes GHSA-cxp7-29fv-2j25.
 - The image of `docker/Dockerfile` is to be built again, with `docker compose build --pull`, so that its floating tag
   `dunglas/frankenphp:1-php8.5` takes FrankenPHP 1.14.1, a security release that embeds the Mercure hub 1.1.7.
