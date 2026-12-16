@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=a764343b9793d183d6d31c8c32e1b7f84d4fdf88ed4b9109aa84055fcf04849d -->
+<!-- phil-dev source-sha256=6aa952c0c860d48c6ff8d994dc3e0fe449887fea59aa2c7fbf47b1fbdaf8c02f -->
 # Points d'extension
 
 ApiSymfony est un gabarit : une application part d'une copie et en possède chaque fichier. Cette page dit ce qu'une
@@ -35,3 +35,4 @@ application change d'abord, où cela se trouve, et ce que le reste du gabarit en
 |---|---|---|
 | Une tâche | [`castor.php`](../../castor.php) | Chaque tâche passe par Castor ; `composer.json` ne contient aucun script de tâche |
 | Une exception à une porte commune | [`phil-dev.php`](../../phil-dev.php) | Une bibliothèque utilisée par `src/` s'ajoute à `deptrac.allow` après que `composer.json` l'exige ; un paquet utilisé seulement par la configuration va dans `unused.ignore` |
+| Un fichier d'outillage du gabarit | `.github/workflows`, `docker`, `vendor-bin`, les configurations des portes | Gardé tel que le gabarit le livre ; `castor template:drift` signale chaque changement comme un écart, donc un changement voulu est noté (README, « Mise à niveau depuis le gabarit ») |

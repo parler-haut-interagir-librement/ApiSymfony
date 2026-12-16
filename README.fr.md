@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=4323fb357bfc43e84572932e69f3b7cc3347b2b0b886dafb033511ff7e66eb27 -->
+<!-- phil-dev source-sha256=eef4a7e6a9d328ce20c693a6fffb09a23790a683147d653a76a9ab6dee17c461 -->
 # ApiSymfony 🕸
 
 [![Latest Version](https://img.shields.io/packagist/v/phil/apisymfony.svg?style=flat-square)](https://packagist.org/packages/phil/apisymfony)
@@ -40,6 +40,7 @@ diffère, et pourquoi, est listé dans [Différences avec MicroSymfony](#différ
 * [Ce qu'il ne contient pas](#ce-quil-ne-contient-pas-)
 * [Bundles PHIL](#bundles-phil-)
 * [Références](#références-)
+* [Mise à niveau depuis le gabarit](#mise-à-niveau-depuis-le-gabarit-)
 * [Autres gabarits « Parler Haut, Interagir Librement »](#autres-gabarits--parler-haut-interagir-librement--)
 * [Contribuer](#contribuer)
 * [Sécurité](#sécurité-)
@@ -111,6 +112,8 @@ SQLite, PostgreSQL et MySQL sans changement.
 
 * [PHP 8.5](https://www.php.net/releases/8.5/fr.php) ou plus récent, avec les extensions de `composer.json`, et
   [Castor](https://castor.jolicode.com)
+* [Composer 2.11](https://getcomposer.org/download/) ou plus récent : la branche LTS 2.2 ne reçoit plus de correctif
+  après le 2026-12-31
 * Le [binaire Symfony](https://symfony.com/download), ou [Docker](https://www.docker.com)
 * L'extension [Xdebug](https://xdebug.org/) ou [PCOV](https://github.com/krakjoe/pcov) pour le rapport de couverture
   du code
@@ -372,6 +375,24 @@ L'[organisation PHIL sur GitHub](https://github.com/parler-haut-interagir-librem
 * [Organizing your Symfony project tests](https://www.strangebuzz.com/en/blog/organizing-your-symfony-project-tests) (strangebuzz.com)
 * [Castor, a journey across the sea of task runners](https://jolicode.com/blog/castor-a-journey-across-the-sea-of-task-runners) (jolicode.com)
 * [The Symfony Framework Best Practices](https://symfony.com/doc/current/best_practices.html) (symfony.com)
+
+## Mise à niveau depuis le gabarit 🔄
+
+Un projet construit sur ApiSymfony garde son propre code et reprend l'outillage de chaque nouvelle version du gabarit :
+
+1. Mettre Composer à jour avec `composer self-update` : le gabarit demande Composer 2.11 ou plus récent.
+2. Lire le [CHANGELOG](CHANGELOG.md) d’ApiSymfony depuis la version du projet, ses sections « Changed » et « Removed »
+   d'abord.
+3. Lancer `castor template:drift`. La tâche clone le gabarit et liste les fichiers d'outillage que le projet a changés
+   ou n'a pas (`.github/workflows`, `docker`, `vendor-bin` et les configurations des portes), puis les contraintes
+   Composer qui diffèrent de celles du gabarit. Lui donner une copie locale ou une autre URL Git, et une étiquette avec
+   `--ref`, pour comparer avec une version donnée plutôt que `main`. Un projet plus ancien que la tâche copie d'abord le
+   bloc « Drift from the template » à la fin de `castor.php`.
+4. Reprendre ce que le projet ne voulait pas changer, et noter ce qu'il change exprès.
+5. Lancer `composer update`, puis `castor ci`.
+
+`castor template:drift` échoue dès qu'elle trouve un écart : une tâche planifiée de l'intégration continue du projet qui
+la lance signale que le gabarit a avancé.
 
 ## Autres gabarits « Parler Haut, Interagir Librement » 🩻
 

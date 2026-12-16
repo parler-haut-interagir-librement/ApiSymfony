@@ -21,6 +21,8 @@ Available commands:
   list                        List commands
  api
   api:token                   [token] Create an API token for the example client, with the scope books:write
+ assets
+  assets:precompressed        [check-precompressed] Compile the assets for prod, then check that each .js and .css file has its .br, .zst and .gz copies
  castor
   castor:composer             [composer] Interact with built-in Composer for castor
   castor:execute              [execute] Execute a remote task from a packagist directory
@@ -67,6 +69,8 @@ Available commands:
   symfony:purge               [purge] Purge all Symfony cache and logs
   symfony:start               [start] Migrate the SQLite database, then serve the application with the Symfony binary
   symfony:stop                [stop] Stop the web server of the Symfony binary
+ template
+  template:drift              [template-drift] List what this project changed or lacks of the template: tooling files and Composer constraints
  test
   test:all                    [test] Run every test suite, eg: "castor test --filter=slug --options=--testdox"
   test:api                    [test-api] Run the API tests only

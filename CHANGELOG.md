@@ -6,6 +6,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 [MicroSymfony](https://github.com/parler-haut-interagir-librement/MicroSymfony), the PHIL version of
 [strangebuzz/MicroSymfony](https://github.com/strangebuzz/MicroSymfony); its own changes are listed here.
 
+## [Unreleased]
+
+The next version is 8.2.2.
+
+### Added
+
+- `castor template:drift`: clones the template, or reads a checkout given to it, at the branch or tag of `--ref`, and
+  lists the tooling files that the project changed or lacks (`.github/workflows`, `docker`, `vendor-bin` and the
+  configurations of the gates), then the Composer constraints that differ from those of the template. It fails when it
+  finds a drift, so that a scheduled job of the continuous integration of a project signals it.
+- The README and its French mirror gain an "Upgrading from the template" section, the checklist for taking a new version
+  of the template, and their "Requirements" name Composer 2.11 or later: the 2.2 LTS branch gets no fix after
+  2026-12-31.
+- `doc/extension-points.md` and its French mirror name the tooling files that `castor template:drift` watches: a
+  change made to them on purpose is noted.
+
 ## [8.2.1] - 2026-12-11
 
 ### Added
