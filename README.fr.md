@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=eef4a7e6a9d328ce20c693a6fffb09a23790a683147d653a76a9ab6dee17c461 -->
+<!-- phil-dev source-sha256=1efea3f0f8189b62c495e4f99fa50d64f005bfafd8ad41387c350f0b3952a5c3 -->
 # ApiSymfony 🕸
 
 [![Latest Version](https://img.shields.io/packagist/v/phil/apisymfony.svg?style=flat-square)](https://packagist.org/packages/phil/apisymfony)
@@ -243,6 +243,24 @@ couverture, et les contrôles de cette application que `lint` et `ci` appellent 
 | `castor ci` | L'intégration continue, en local : la couverture, toutes les vérifications, puis `test:schema`. |
 | `castor hooks` | Les crochets git : les vérifications rapides des fichiers indexés avant chaque commit. |
 | `castor assets:precompressed` | Les assets compilés pour la prod, chaque fichier `.js` et `.css` vérifié pour ses copies `.br`, `.zst` et `.gz`. |
+
+### Symfony AI Mate
+
+[Symfony AI Mate](https://symfony.com/doc/current/ai/components/mate.html) donne aux agents de code (Claude Code,
+Codex, Cursor…) ce que l'application mesure, sans la démarrer : les services du conteneur compilé, les profils du
+profiler et les journaux Monolog. `symfony/ai-mate` et ses extensions Symfony et Monolog sont des dépendances de
+développement, en bêta, jamais installées en production.
+
+`vendor/bin/mate tools:list` liste les outils des extensions activées, `tools:inspect <outil>` donne les paramètres
+de l'un d'eux et `tools:call <outil> --<paramètre>=<valeur>` le lance, comme `vendor/bin/mate tools:call
+symfony-profiler-list --limit=1` ; `vendor/bin/mate discover` prend en compte une extension ajoutée ou retirée depuis.
+
+`mate/extensions.php` liste les extensions et leurs skills, copiés dans `.agents/skills/` et liés depuis
+`.claude/skills/` ; `mate discover` le réécrit en ne gardant que ses clés `enabled` et `mode`, de même que le bloc géré
+d'`AGENTS.md`. Le plugin Composer `symfony/ai-mate-composer-plugin` refait cette découverte après chaque
+`composer install` ou `composer update`. Un outil propre au projet est une méthode publique marquée `#[MateTool]` dans
+`mate/src/` (espace de noms `Mate\`). Mate ne masque une valeur que par le nom de sa clé : un outil ne rend jamais de
+secret ni de donnée personnelle.
 
 ## Portes de qualité 🚦
 
