@@ -44,7 +44,7 @@
         "doctrine/migrations": "^3.10",
         "doctrine/orm": "^3.8",
         "doctrine/persistence": "^4.2",
-        "league/commonmark": "^2.10",
+        "league/commonmark": "^2.11.1",
         "phil/api-contract": "^0.1@alpha",
         "phil/api-contract-bundle": "^0.3@alpha",
         "phil/api-keys-bundle": "^0.2@alpha",
@@ -83,7 +83,7 @@
         "symfony/yaml": "^8.2",
         "twig/extra-bundle": "^3.31",
         "twig/markdown-extra": "^3.31.1",
-        "twig/twig": "^3.31"
+        "twig/twig": "^3.32.1"
     },
     "require-dev": {
         "api-platform/test": "^5.0",
