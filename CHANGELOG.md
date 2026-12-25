@@ -8,6 +8,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+The next version is 8.2.3.
+
 ### Security
 
 - The floors of `twig/twig` (3.32.1) and `league/commonmark` (2.11.1) rise to the versions that fix their latest
