@@ -121,6 +121,7 @@
         "symfony/polyfill-php85": "*"
     },
     "conflict": {
+        "api-platform/serializer": "<5.0.16 || >=5.1.0-alpha.1 <5.1.1",
         "symfony/symfony": "*"
     },
     "minimum-stability": "beta",

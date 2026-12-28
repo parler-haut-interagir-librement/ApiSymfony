@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 [MicroSymfony](https://github.com/parler-haut-interagir-librement/MicroSymfony), the PHIL version of
 [strangebuzz/MicroSymfony](https://github.com/strangebuzz/MicroSymfony); its own changes are listed here.
 
+## [Unreleased]
+
+### Security
+
+- `api-platform/serializer` rises to 5.0.16, and the versions that carry its two advisories of 2026-12-28 are refused:
+  GHSA-f4fw-x2vr-6r6w (high) and GHSA-gmjj-x67f-pwrf (medium).
+
 ## [8.2.3] - 2026-12-26
 
 ### Security
