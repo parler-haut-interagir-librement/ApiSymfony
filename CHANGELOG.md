@@ -8,10 +8,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+The next version is 8.2.4.
+
 ### Security
 
 - `api-platform/serializer` rises to 5.0.16, and the versions that carry its two advisories of 2026-12-28 are refused:
   GHSA-f4fw-x2vr-6r6w (high) and GHSA-gmjj-x67f-pwrf (medium).
+- The floor of `league/commonmark` rises to 2.12, the version that fixes the denial of service of its Embed extension
+  (GHSA-5gh6-chcf-gvwv, medium), and `nette/utils` before 4.1.7 is refused (GHSA-hccp-p4jh-xqp3, low).
+- The development tools of `vendor-bin/twig` refuse `nette/php-generator` before 4.2.7 (GHSA-gf66-crvh-w4mc, high) and
+  `nette/utils` before 4.1.7.
 
 ## [8.2.3] - 2026-12-26
 
