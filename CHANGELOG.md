@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 [MicroSymfony](https://github.com/parler-haut-interagir-librement/MicroSymfony), the PHIL version of
 [strangebuzz/MicroSymfony](https://github.com/strangebuzz/MicroSymfony); its own changes are listed here.
 
+## [Unreleased]
+
+The next version is 8.2.5.
+
+### Changed
+
+- The version follows the other templates of PHIL, released together: nothing else changes in this one.
+
 ## [8.2.4] - 2026-12-29
 
 ### Security
